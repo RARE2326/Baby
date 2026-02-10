@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      background-color: #ffe6e6;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 { color: #e6005c; }
+    p { font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Happy Valentine’s Day 💘</h1>
+  <p>
+    Hi Baby,<br><br>
+    Every day with you feels like home.<br>
+    Thank you for choosing me, loving me, and being you.<br><br>
+    I love you always ❤️
+  </p>
+</body>
+</html>
